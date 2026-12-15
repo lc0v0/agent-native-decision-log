@@ -2,7 +2,7 @@
   "name": "agent-native-decision-log",
   "displayName": "Agent Native Decision Log",
   "private": true,
-  "description": "Workspace app for Agent Native Decision Log.",
+  "description": "An easy-to-replicate Agent-Native decision log with shared UI and agent actions.",
   "type": "module",
   "scripts": {
     "migrate:production": "tsx scripts/migrate-production.ts",
